@@ -16,7 +16,16 @@
 - 🤖 **Building:** a team of scheduled AI agents that runs my own job search, with a human approving every send.
 - 🎓 MS Business Intelligence & Analytics, Stevens Institute of Technology · CBAP · Databricks Data Engineer Associate · Microsoft PL-300
 
-### 🚀 Featured projects
+### 🤖 AI engineering projects
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [**llm-sql-assistant**](https://github.com/jagangalla1999/llm-sql-assistant) | Plain-English questions → SQL with Claude, behind a guard that blocks writes, file access and unknown tables; execution-accuracy eval harness | Claude API · DuckDB · Python |
+| [**rag-policy-qa**](https://github.com/jagangalla1999/rag-policy-qa) | Policy Q&A with mandatory section citations and out-of-scope refusal; retrieval hit@3 100% on a 20-question eval set | RAG · BM25 · Claude API |
+| [**invoice-p2p-automation**](https://github.com/jagangalla1999/invoice-p2p-automation) | Three-way match + exception routing + duplicate detection; Claude extracts emailed invoices; 94% auto-approved, every exception caught | Python · Claude API |
+| [**ai-job-search-agents**](https://github.com/jagangalla1999/ai-job-search-agents) | Multi-agent job-search system: design, guardrails and a fit-scoring module | Claude agents · Python |
+
+### 🚀 Data engineering & analytics projects
 
 | Project | What it shows | Stack |
 |---|---|---|
@@ -24,7 +33,6 @@
 | [**trade-reconciliation-dbt**](https://github.com/jagangalla1999/trade-reconciliation-dbt) | dbt models that reconcile front-office trades to the custodian feed: every break found, sized in $ and aged; 21 tests, 99.35% match rate | dbt · DuckDB · SQL |
 | [**claims-analytics-sql**](https://github.com/jagangalla1999/claims-analytics-sql) | Medicaid-style claims warehouse: star schema, data-quality gates, PMPM, ER per 1,000, denial outliers | SQL · DuckDB · Python |
 | [**retail-lakehouse-pipeline**](https://github.com/jagangalla1999/retail-lakehouse-pipeline) | Incremental bronze → silver → gold pipeline with MERGE upserts, quarantine and reconciliation tests | Python · SQL · Parquet |
-| [**ai-job-search-agents**](https://github.com/jagangalla1999/ai-job-search-agents) | Multi-agent job-search system: design, guardrails and a fit-scoring module | Claude agents · Python |
 | [**Amazon E-Commerce Data Warehouse & BI**](https://github.com/jagangalla1999/Amazon-E-Commerce-Data-Warehouse-and-Business-Intelligence-Development) | Star-schema warehouse with Tableau dashboards for sales, customer and inventory analysis | Tableau · Alteryx · MongoDB |
 | [**GenAI Advertising Content**](https://github.com/jagangalla1999/Dynamic-Advertising-Content-Creation-with-GenAI-Integration) | Generative AI ad copy built on proven frameworks (AIDA, BAB) | Python · LLMs |
 

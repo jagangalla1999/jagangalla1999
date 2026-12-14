@@ -21,6 +21,7 @@
 | Project | What it shows | Stack |
 |---|---|---|
 | [**erp-migration-validator**](https://github.com/jagangalla1999/erp-migration-validator) | Config-driven source-to-target checks for ERP migrations; finds all 37 injected defects in 50k rows in ~0.3 s | Python · pandas · pytest |
+| [**trade-reconciliation-dbt**](https://github.com/jagangalla1999/trade-reconciliation-dbt) | dbt models that reconcile front-office trades to the custodian feed: every break found, sized in $ and aged; 21 tests, 99.35% match rate | dbt · DuckDB · SQL |
 | [**claims-analytics-sql**](https://github.com/jagangalla1999/claims-analytics-sql) | Medicaid-style claims warehouse: star schema, data-quality gates, PMPM, ER per 1,000, denial outliers | SQL · DuckDB · Python |
 | [**retail-lakehouse-pipeline**](https://github.com/jagangalla1999/retail-lakehouse-pipeline) | Incremental bronze → silver → gold pipeline with MERGE upserts, quarantine and reconciliation tests | Python · SQL · Parquet |
 | [**ai-job-search-agents**](https://github.com/jagangalla1999/ai-job-search-agents) | Multi-agent job-search system: design, guardrails and a fit-scoring module | Claude agents · Python |
